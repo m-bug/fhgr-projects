@@ -3,6 +3,9 @@ import matplotlib.pyplot as plt
 
 # source: https://medium.com/@whystudying/monte-carlo-simulation-with-python-13e09731d500
 
+## GETTING STARTED:
+# pip install numpy matplotlib
+
 # Zufallswert Generation mit Seed (42): Bei jedem Ausführen gleiche Simulation
 rng = np.random.default_rng(42)
 n = 10_000  # Anzahl MONTE CARLO Simulationen pro Umsteigezeit (Paar aus Verspätung Zug + Umsteigezeit)
