@@ -45,6 +45,7 @@ def vierfeldertafel(df):
     return tab.reindex(index=["Wochenende", "Werktag"], columns=["ja", "nein"])
 
 ## Wählt den Test nach der Regel aus dem Skript und gibt (Name, p) zurück.
+# spurce: https://www.geeksforgeeks.org/python/python-pearsons-chi-square-test/
 def teste(tab):
     if tab.values.min() > 5:
         # correction=False: klassischer Chi-Quadrat-Test wie in im Excel von der lektion
@@ -97,5 +98,5 @@ if __name__ == "__main__":
     grafik(quote, p, "m08_01_wochenende_kauf.png")
 
     # 2) Kleine Zufallsstichprobe: zeigt, wann der Fisher-Test nötig wird
-    klein = df.sample(n=40, random_state=SEED)
-    auswerten(vierfeldertafel(klein), "Zufallsstichprobe (n = 40)")
+    sample = df.sample(n=40, random_state=SEED)
+    auswerten(vierfeldertafel(sample), "Zufallsstichprobe (n = 40)")
